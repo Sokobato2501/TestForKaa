@@ -8,3 +8,4 @@ Route::get('/', function () {
 });
 
 Route::get('/download-qr-pdf', [QrController::class, 'download']);
+Route::get('/stream-qr-pdf', [QrController::class, 'stream']);

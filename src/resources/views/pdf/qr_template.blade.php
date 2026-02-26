@@ -10,7 +10,7 @@
 </head>
 <body>
 <h1>Документ с QR-кодом</h1>
-<p>{{ $text }}</p>
+<p>Привет! Это текст в PDF, сгенерированный через Endroid.</p>
 
 <div class="qr-container">
     <!-- Переменная уже содержит 'data:image/png;base64,...' -->
