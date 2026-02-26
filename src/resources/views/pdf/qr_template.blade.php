@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 <head>
+    <title>PDF_File</title>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <style>
         body { font-family: "DejaVu Sans", sans-serif; text-align: center; }
